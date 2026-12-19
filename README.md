@@ -3,7 +3,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-arindam--giri-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/arindam-giri)
 [![Tech Blog](https://img.shields.io/badge/Blog-debugpoint.com-111827?style=flat-square&logo=rss)](https://www.debugpoint.com)
-[![Email](https://img.shields.io/badge/Email-dpicube%40gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:dpicube@gmail.com)
 
 ---
 
